@@ -14,8 +14,8 @@
     <div class="inner">
       <a href="index.html" class="nav-logo">
         <!-- Replace src with actual logo file -->
-        <img src="assets/images/logo.png" alt="Dr. Bretsky" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
-        <span class="nav-logo-fallback" style="display:none">Dr. Bretsky</span>
+        <img src="assets/images/main-logo.png" alt="Dr. Bretsky" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+        <span class="nav-logo-fallback" style="display:none">Dr. Bretsky Test</span>
       </a>
       <div class="nav-links">
         <a href="pages/about.html">About</a>
@@ -57,6 +57,25 @@
       <span>Direct Primary Care memberships open</span>
     </div>
   </div>
+
+  <!-- MEET DR. BRETSKY -->
+  <section class="doctor-intro">
+    <div class="doctor-intro-inner">
+      <div class="doctor-intro-photo-wrap">
+        <img src="assets/images/dr-bretsky-portrait.jpg" alt="Dr. Philip Bretsky" class="doctor-intro-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+        <div class="doctor-intro-photo-fallback" style="display:none;">Add image: <code>assets/images/dr-bretsky-portrait.jpg</code></div>
+      </div>
+      <div class="doctor-intro-copy">
+        <div class="doctor-intro-eyebrow">Meet Your Physician</div>
+        <h2>Dr. Philip M. Bretsky, <em>MD, PhD</em></h2>
+        <p>Board-certified internist and epidemiologist in Santa Monica, focused on evidence-based primary care, prevention, and long-term patient relationships.</p>
+        <div class="doctor-intro-links">
+          <a href="pages/about.html" class="btn btn-link">Read full bio →</a>
+          <a href="pages/contact.html" class="btn btn-link">Book consultation →</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- HERO: featured post left / recent posts right -->
   <section class="hero">
@@ -110,37 +129,43 @@
   </div>
   <div class="expertise-grid-wrap">
     <div class="expertise-grid">
-      <a href="pages/direct-primary-care.html" class="expertise-card">
+      <a href="pages/direct-primary-care.html" class="expertise-card expertise-card--dpc">
+        <div class="ec-icon" aria-hidden="true">⚕</div>
         <div class="ec-num">01</div>
         <div class="ec-title">Direct Primary Care</div>
         <p class="ec-desc">Unhurried appointments, direct physician access, medicine without insurance interference.</p>
         <span class="ec-link">Read more →</span>
       </a>
-      <a href="pages/medical-consultation.html" class="expertise-card">
+      <a href="pages/medical-consultation.html" class="expertise-card expertise-card--consult">
+        <div class="ec-icon" aria-hidden="true">🩺</div>
         <div class="ec-num">02</div>
         <div class="ec-title">Medical Consultation</div>
         <p class="ec-desc">In-person and virtual additional opinions for complex diagnoses and treatment decisions.</p>
         <span class="ec-link">Read more →</span>
       </a>
-      <a href="pages/epidemiology.html" class="expertise-card">
+      <a href="pages/epidemiology.html" class="expertise-card expertise-card--epi">
+        <div class="ec-icon" aria-hidden="true">🧪</div>
         <div class="ec-num">03</div>
         <div class="ec-title">Epidemiologic Surveillance</div>
         <p class="ec-desc">Population-level risk thinking applied to individual patient care and screening strategy.</p>
         <span class="ec-link">Read more →</span>
       </a>
-      <a href="pages/cancer-detection.html" class="expertise-card">
+      <a href="pages/cancer-detection.html" class="expertise-card expertise-card--cancer">
+        <div class="ec-icon" aria-hidden="true">🎗</div>
         <div class="ec-num">04</div>
         <div class="ec-title">Early Cancer Detection</div>
         <p class="ec-desc">Individualized screening built on genetic risk, family history, and the Galleri® blood test.</p>
         <span class="ec-link">Read more →</span>
       </a>
-      <a href="pages/genomic-analysis.html" class="expertise-card">
+      <a href="pages/genomic-analysis.html" class="expertise-card expertise-card--genomic">
+        <div class="ec-icon" aria-hidden="true">🧬</div>
         <div class="ec-num">05</div>
         <div class="ec-title">Genomic Analysis</div>
         <p class="ec-desc">SNP analysis and population-level risk modeling applied to your individual care plan.</p>
         <span class="ec-link">Read more →</span>
       </a>
-      <a href="pages/health-solutions.html" class="expertise-card">
+      <a href="pages/health-solutions.html" class="expertise-card expertise-card--solutions">
+        <div class="ec-icon" aria-hidden="true">✚</div>
         <div class="ec-num">06</div>
         <div class="ec-title">Health Solutions &amp; Expert Referral</div>
         <p class="ec-desc">Comprehensive care coordination and specialist referral network across Los Angeles.</p>
